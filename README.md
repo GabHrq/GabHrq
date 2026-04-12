@@ -1,4 +1,4 @@
-## Oi, sou Gabi. 👋
+## Olá, sou o Henrique
 
 Estudante de Ciência da Computação, com foco em desenvolvimento de soluções para web. 
 
